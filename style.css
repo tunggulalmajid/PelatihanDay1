@@ -1,0 +1,126 @@
+h1 {
+  font-size: 80px;
+  margin-bottom: -10px;
+}
+h3 {
+  font-weight: lighter;
+}
+
+.btn-sign {
+  background-color: rgba(227, 227, 227, 1);
+  border: 1px black;
+  border-radius: 5px;
+  width: 80px;
+  height: 30px;
+}
+
+.btn-reg {
+  background-color: rgba(44, 44, 44, 1);
+  color: white;
+  border: 1px black;
+  border-radius: 5px;
+  width: 80px;
+  height: 30px;
+}
+
+body {
+  font-family: sans-serif;
+  margin: 0px;
+  padding: 0px;
+}
+
+nav {
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  align-items: center;
+}
+
+nav img {
+  cursor: pointer;
+}
+
+.input-text {
+  height: 30px;
+  border: 1px black;
+  border-radius: 5px;
+  padding: 10px;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 75%;
+  transform: scale(105%);
+}
+
+.btn-submit {
+  background-color: rgba(44, 44, 44, 1);
+  color: white;
+  border: 1px black;
+  border-radius: 5px;
+  width: 80px;
+  height: 30px;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+}
+a:hover {
+  opacity: 75%;
+}
+
+.nav-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+main {
+  background-color: rgba(245, 245, 245, 1);
+  padding-top: 150px;
+  padding-bottom: 150px;
+  text-align: center;
+}
+
+footer {
+  padding-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 150px;
+  padding-bottom: 10px;
+}
+.container-logo {
+  margin-top: 20px;
+}
+.logo-footer {
+  margin-left: -3px;
+  margin-bottom: 10px;
+}
+
+.logo-footer:hover {
+  cursor: pointer;
+}
+
+.logo-list {
+  display: flex;
+  gap: 10px;
+}
+
+.logo-list img:hover {
+  cursor: pointer;
+}
+
+.uscase {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
